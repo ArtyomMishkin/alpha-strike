@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  alpha-strike:
+    build: .
+    container_name: alpha-strike
+    ports:
+      - "8121:8121"
+    volumes:
+      - ./data:/root/data
+      - ./static:/root/static
+    restart: unless-stopped
+    environment:
+      - TZ=Europe/Moscow
+      - PORT=8121

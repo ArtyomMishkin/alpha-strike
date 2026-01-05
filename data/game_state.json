@@ -1,0 +1,410 @@
+{
+  "planets": [
+    {
+      "name": "St. Ives",
+      "x": 949,
+      "y": 427,
+      "faction": "stives",
+      "factionColor": "#00ffff",
+      "factionName": "Сент-Ивское Объединение",
+      "balance": 0,
+      "isBorderPlanet": true,
+      "missions": [
+        {
+          "name": "Эвакуация груза",
+          "status": "active"
+        },
+        {
+          "name": "Контроль поля битвы",
+          "status": "active"
+        },
+        {
+          "name": "Уничтожение противника",
+          "status": "active"
+        }
+      ],
+      "isNeutral": false,
+      "originalFaction": "stives",
+      "currentFactionName": "Сент-Ивское Объединение"
+    },
+    {
+      "name": "Brighton",
+      "x": 810,
+      "y": 347,
+      "faction": "stives",
+      "factionColor": "#00ffff",
+      "factionName": "Сент-Ивское Объединение",
+      "balance": 0,
+      "isBorderPlanet": true,
+      "missions": [
+        {
+          "name": "Эвакуация груза",
+          "status": "active"
+        },
+        {
+          "name": "Контроль поля битвы",
+          "status": "active"
+        },
+        {
+          "name": "Уничтожение противника",
+          "status": "active"
+        }
+      ],
+      "isNeutral": false,
+      "originalFaction": "stives",
+      "currentFactionName": "Сент-Ивское Объединение"
+    },
+    {
+      "name": "Capella",
+      "x": 573,
+      "y": 183,
+      "faction": "capellan",
+      "factionColor": "#00ff00",
+      "factionName": "Капелланская Конфедерация",
+      "balance": 0,
+      "isBorderPlanet": true,
+      "missions": [
+        {
+          "name": "Эвакуация груза",
+          "status": "active"
+        },
+        {
+          "name": "Контроль поля битвы",
+          "status": "active"
+        },
+        {
+          "name": "Уничтожение противника",
+          "status": "active"
+        }
+      ],
+      "isNeutral": false,
+      "originalFaction": "capellan",
+      "currentFactionName": "Капелланская Конфедерация"
+    },
+    {
+      "name": "Sian",
+      "x": 392,
+      "y": 509,
+      "faction": "capellan",
+      "factionColor": "#00ff00",
+      "factionName": "Капелланская Конфедерация",
+      "balance": 0,
+      "isBorderPlanet": true,
+      "missions": [
+        {
+          "name": "Эвакуация груза",
+          "status": "active"
+        },
+        {
+          "name": "Контроль поля битвы",
+          "status": "active"
+        },
+        {
+          "name": "Уничтожение противника",
+          "status": "active"
+        }
+      ],
+      "isNeutral": false,
+      "originalFaction": "capellan",
+      "currentFactionName": "Капелланская Конфедерация"
+    }
+  ],
+  "warRecords": [
+    {
+      "id": "init",
+      "timestamp": "2026-01-04T18:27:22.5255366+03:00",
+      "type": "SYSTEM",
+      "planet": "Вселенная",
+      "userId": 0,
+      "userName": "Система",
+      "userRank": "Администратор",
+      "userFaction": "system",
+      "details": "Система Alpha Strike инициализирована"
+    }
+  ],
+  "players": [
+    {
+      "id": 1,
+      "name": "Мишкин Артём",
+      "rank": "Командир Нова",
+      "faction": "stives"
+    },
+    {
+      "id": 2,
+      "name": "Андрей Павлов",
+      "rank": "Сао-Вей",
+      "faction": "capellan"
+    },
+    {
+      "id": 3,
+      "name": "Жеребцов Михаил (Микка)",
+      "rank": "Рядовой",
+      "faction": "capellan"
+    },
+    {
+      "id": 4,
+      "name": "Макушкин Александр",
+      "rank": "Шиа-Бей-Бинг",
+      "faction": "capellan"
+    },
+    {
+      "id": 5,
+      "name": "Boris Leonov",
+      "rank": "Командир Нова",
+      "faction": "stives"
+    },
+    {
+      "id": 6,
+      "name": "Олег Пачев",
+      "rank": "Звёздный Командир",
+      "faction": "stives"
+    },
+    {
+      "id": 7,
+      "name": "Архан",
+      "rank": "Адепт",
+      "faction": "stives"
+    },
+    {
+      "id": 8,
+      "name": "Сергей Протасов",
+      "rank": "Сао-Вей",
+      "faction": "capellan"
+    },
+    {
+      "id": 9,
+      "name": "Леонид Черкасов",
+      "rank": "Мехвоин",
+      "faction": "stives"
+    },
+    {
+      "id": 10,
+      "name": "Amardil",
+      "rank": "Рядовой",
+      "faction": "stives"
+    },
+    {
+      "id": 11,
+      "name": "Tihiron Rrr (Данила)",
+      "rank": "Рядовой",
+      "faction": "capellan"
+    },
+    {
+      "id": 12,
+      "name": "Шестериков Александр",
+      "rank": "Мехвоин",
+      "faction": "stives"
+    },
+    {
+      "id": 13,
+      "name": "Шестерикова Таисия",
+      "rank": "Шиа-Бей-Бинг",
+      "faction": "capellan"
+    },
+    {
+      "id": 14,
+      "name": "Андрей Шумов",
+      "rank": "Сержант\t",
+      "faction": "stives"
+    }
+  ],
+  "playerStats": {
+    "1": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "10": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "11": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "12": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "13": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "14": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "2": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "3": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "4": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "5": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "6": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "7": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "8": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    },
+    "9": {
+      "victories": 0,
+      "defeats": 0,
+      "draws": 0,
+      "totalGames": 0,
+      "lastActivity": "2026-01-04T18:27:22.5255366+03:00",
+      "lastGame": {
+        "date": "0001-01-01T00:00:00Z",
+        "planet": "",
+        "result": "",
+        "points": 0,
+        "mission": ""
+      }
+    }
+  },
+  "lastSaved": "2026-01-05T16:51:54.1929097+03:00"
+}
